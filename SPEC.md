@@ -208,5 +208,5 @@ El modo y el retraso se guardan solo en memoria.
 
 ## 6. Pruebas (`SelfTest.cs`)
 
-`Recortador.exe --selftest` prueba las funciones `internal static`, hace una captura real de la pantalla virtual,
+`Recortador.exe --selftest` prueba el recorte, las marcas y los avisos (casi todas las funciones `internal static`), hace una captura real de la pantalla virtual,
 escribe líneas `PASS` o `FAIL` y devuelve 0 solo si todo pasa.
